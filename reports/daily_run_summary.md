@@ -1,14 +1,14 @@
 # Daily collection summary
 
-- Run time (UTC): 2026-11-28T02:52:05.167885+00:00
+- Run time (UTC): 2026-11-29T01:28:29.069496+00:00
 - Boards attempted: 32
 - Boards fetched completely: 32
 - Errors/incomplete boards: 0
-- New jobs: 10
-- Changed jobs: 2
-- Vanished jobs (confirmed only by complete snapshots): 29
-- Active jobs in private history after run: 1998
-- Active tech jobs in the five cities: 260
+- New jobs: 0
+- Changed jobs: 0
+- Vanished jobs (confirmed only by complete snapshots): 1
+- Active jobs in private history after run: 1997
+- Active tech jobs in the five cities: 259
 - Existing active listings rebucketed into the five cities: 0
 - Tech jobs among those rebucketed listings: 0
 
@@ -22,7 +22,7 @@
 | QA/Test | 30 |
 | Security | 40 |
 | IT Support/Systems | 30 |
-| Product/Design (tech-adjacent) | 165 |
+| Product/Design (tech-adjacent) | 164 |
 | Non-Tech | 549 |
 | Unclassified | 761 |
 

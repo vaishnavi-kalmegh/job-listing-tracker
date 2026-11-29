@@ -4,26 +4,26 @@
     "DevOps/Cloud/SRE/Infra": 86,
     "IT Support/Systems": 30,
     "Non-Tech": 549,
-    "Product/Design (tech-adjacent)": 165,
+    "Product/Design (tech-adjacent)": 164,
     "QA/Test": 30,
     "Security": 40,
     "Software Engineering": 183,
     "Unclassified": 761
   },
-  "active_jobs_after_run": 1998,
+  "active_jobs_after_run": 1997,
   "boards_attempted": 32,
   "boards_fetched": 32,
   "boards_not_fetched": 0,
-  "changed_jobs": 2,
+  "changed_jobs": 0,
   "city_counts": {
     "Bengaluru": {
-      "all_jobs": 262,
+      "all_jobs": 261,
       "is_tech_false": 45,
       "is_tech_null": 85,
-      "is_tech_true": 132,
+      "is_tech_true": 131,
       "non_tech_jobs": 45,
-      "product_design_jobs": 18,
-      "tech_jobs": 132,
+      "product_design_jobs": 17,
+      "tech_jobs": 131,
       "unclassified_jobs": 85
     },
     "Delhi NCR": {
@@ -98,9 +98,9 @@
     }
   },
   "errors": 0,
-  "five_city_all_jobs": 513,
-  "five_city_tech_jobs": 260,
-  "jobs_seen_this_run": 1998,
+  "five_city_all_jobs": 512,
+  "five_city_tech_jobs": 259,
+  "jobs_seen_this_run": 1997,
   "location_rebucket_moves": {
     "all_jobs": 0,
     "by_city": {
@@ -127,7 +127,7 @@
     },
     "tech_jobs": 0
   },
-  "new_jobs": 10,
-  "run_at": "2026-11-28T02:52:05.167885+00:00",
-  "vanished_jobs": 29
+  "new_jobs": 0,
+  "run_at": "2026-11-29T01:28:29.069496+00:00",
+  "vanished_jobs": 1
 }

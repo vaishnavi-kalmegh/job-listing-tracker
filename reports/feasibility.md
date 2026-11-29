@@ -77,8 +77,8 @@ If volume is below approximately 300 jobs or any city has no observed entry-leve
 <!-- TECH_FEASIBILITY_START -->
 ## Tech-only feasibility (latest successful collector history)
 
-- Active jobs across the five cities: **513**.
-- Active tech jobs across the five cities: **260**.
+- Active jobs across the five cities: **512**.
+- Active tech jobs across the five cities: **259**.
 - Tech-only volume clears approximately 300 jobs: **NO**.
 - Existing active listings moved from non-city buckets into the five cities by the updated location rules: **0**, including **0 tech jobs**.
 - Counts below are active records in the private collection database; all roles are collected, and filtering is applied only for analysis.
@@ -87,7 +87,7 @@ If volume is below approximately 300 jobs or any city has no observed entry-leve
 |---|---:|---:|---:|
 | Pune | 60 | 38 | 4 |
 | Hyderabad | 108 | 56 | 3 |
-| Bengaluru | 262 | 132 | 18 |
+| Bengaluru | 261 | 131 | 17 |
 | Delhi NCR | 48 | 29 | 4 |
 | Mumbai | 35 | 5 | 0 |
 
@@ -99,7 +99,7 @@ The is_tech field is true for technical roles and Product/Design (tech-adjacent)
 |---|---:|---:|---:|---:|---:|
 | Pune | 60 | 38 | 5 | 17 | 4 |
 | Hyderabad | 108 | 56 | 8 | 44 | 3 |
-| Bengaluru | 262 | 132 | 45 | 85 | 18 |
+| Bengaluru | 261 | 131 | 45 | 85 | 17 |
 | Delhi NCR | 48 | 29 | 9 | 10 | 4 |
 | Mumbai | 35 | 5 | 19 | 11 | 0 |
 | India - Remote/Other | 52 | 15 | 18 | 19 | 1 |
