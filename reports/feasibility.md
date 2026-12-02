@@ -77,19 +77,19 @@ If volume is below approximately 300 jobs or any city has no observed entry-leve
 <!-- TECH_FEASIBILITY_START -->
 ## Tech-only feasibility (latest successful collector history)
 
-- Active jobs across the five cities: **503**.
-- Active tech jobs across the five cities: **254**.
+- Active jobs across the five cities: **507**.
+- Active tech jobs across the five cities: **256**.
 - Tech-only volume clears approximately 300 jobs: **NO**.
 - Existing active listings moved from non-city buckets into the five cities by the updated location rules: **0**, including **0 tech jobs**.
 - Counts below are active records in the private collection database; all roles are collected, and filtering is applied only for analysis.
 
 | City | All active jobs | Tech-only jobs | Product/Design tag |
 |---|---:|---:|---:|
-| Pune | 59 | 38 | 4 |
+| Pune | 59 | 37 | 4 |
 | Hyderabad | 107 | 56 | 3 |
-| Bengaluru | 252 | 126 | 18 |
-| Delhi NCR | 50 | 29 | 4 |
-| Mumbai | 35 | 5 | 0 |
+| Bengaluru | 255 | 130 | 19 |
+| Delhi NCR | 52 | 29 | 4 |
+| Mumbai | 34 | 4 | 0 |
 
 ### All active jobs by location bucket and is_tech
 
@@ -97,14 +97,14 @@ The is_tech field is true for technical roles and Product/Design (tech-adjacent)
 
 | Location bucket | All active jobs | is_tech = true | is_tech = false | is_tech = null | Product/Design |
 |---|---:|---:|---:|---:|---:|
-| Pune | 59 | 38 | 5 | 16 | 4 |
+| Pune | 59 | 37 | 5 | 17 | 4 |
 | Hyderabad | 107 | 56 | 8 | 43 | 3 |
-| Bengaluru | 252 | 126 | 45 | 81 | 18 |
-| Delhi NCR | 50 | 29 | 11 | 10 | 4 |
-| Mumbai | 35 | 5 | 18 | 12 | 0 |
-| India - Remote/Other | 50 | 15 | 18 | 17 | 1 |
-| Outside India | 1103 | 302 | 359 | 442 | 115 |
-| Unparsed | 327 | 115 | 82 | 130 | 20 |
+| Bengaluru | 255 | 130 | 45 | 80 | 19 |
+| Delhi NCR | 52 | 29 | 12 | 11 | 4 |
+| Mumbai | 34 | 4 | 17 | 13 | 0 |
+| India - Remote/Other | 48 | 16 | 17 | 15 | 1 |
+| Outside India | 1108 | 305 | 356 | 447 | 121 |
+| Unparsed | 331 | 116 | 84 | 131 | 20 |
 
 ### Excluded from analysis
 
@@ -112,12 +112,12 @@ These records remain in collection history and are excluded from tech-only analy
 
 | Location bucket | Non-Tech | Unclassified role |
 |---|---:|---:|
-| Pune | 5 | 16 |
+| Pune | 5 | 17 |
 | Hyderabad | 8 | 43 |
-| Bengaluru | 45 | 81 |
-| Delhi NCR | 11 | 10 |
-| Mumbai | 18 | 12 |
-| India - Remote/Other | 18 | 17 |
-| Outside India | 359 | 442 |
-| Unparsed | 82 | 130 |
+| Bengaluru | 45 | 80 |
+| Delhi NCR | 12 | 11 |
+| Mumbai | 17 | 13 |
+| India - Remote/Other | 17 | 15 |
+| Outside India | 356 | 447 |
+| Unparsed | 84 | 131 |
 <!-- TECH_FEASIBILITY_END -->
