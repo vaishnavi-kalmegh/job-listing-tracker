@@ -8,13 +8,13 @@
     "QA/Test": 29,
     "Security": 43,
     "Software Engineering": 190,
-    "Unclassified": 758
+    "Unclassified": 759
   },
-  "active_jobs_after_run": 1999,
+  "active_jobs_after_run": 2000,
   "boards_attempted": 32,
   "boards_fetched": 32,
   "boards_not_fetched": 0,
-  "changed_jobs": 99,
+  "changed_jobs": 0,
   "city_counts": {
     "Bengaluru": {
       "all_jobs": 256,
@@ -67,14 +67,14 @@
       "unclassified_jobs": 12
     },
     "Outside India": {
-      "all_jobs": 1109,
+      "all_jobs": 1110,
       "is_tech_false": 350,
-      "is_tech_null": 452,
+      "is_tech_null": 453,
       "is_tech_true": 307,
       "non_tech_jobs": 350,
       "product_design_jobs": 122,
       "tech_jobs": 307,
-      "unclassified_jobs": 452
+      "unclassified_jobs": 453
     },
     "Pune": {
       "all_jobs": 60,
@@ -100,7 +100,7 @@
   "errors": 0,
   "five_city_all_jobs": 506,
   "five_city_tech_jobs": 258,
-  "jobs_seen_this_run": 1999,
+  "jobs_seen_this_run": 2000,
   "location_rebucket_moves": {
     "all_jobs": 0,
     "by_city": {
@@ -127,7 +127,7 @@
     },
     "tech_jobs": 0
   },
-  "new_jobs": 34,
-  "run_at": "2026-12-05T02:34:17.569452+00:00",
-  "vanished_jobs": 34
+  "new_jobs": 1,
+  "run_at": "2026-12-06T01:49:47.104500+00:00",
+  "vanished_jobs": 0
 }

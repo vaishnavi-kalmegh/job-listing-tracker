@@ -1,13 +1,13 @@
 # Daily collection summary
 
-- Run time (UTC): 2026-12-05T02:34:17.569452+00:00
+- Run time (UTC): 2026-12-06T01:49:47.104500+00:00
 - Boards attempted: 32
 - Boards fetched completely: 32
 - Errors/incomplete boards: 0
-- New jobs: 34
-- Changed jobs: 99
-- Vanished jobs (confirmed only by complete snapshots): 34
-- Active jobs in private history after run: 1999
+- New jobs: 1
+- Changed jobs: 0
+- Vanished jobs (confirmed only by complete snapshots): 0
+- Active jobs in private history after run: 2000
 - Active tech jobs in the five cities: 258
 - Existing active listings rebucketed into the five cities: 0
 - Tech jobs among those rebucketed listings: 0
@@ -24,7 +24,7 @@
 | IT Support/Systems | 32 |
 | Product/Design (tech-adjacent) | 169 |
 | Non-Tech | 541 |
-| Unclassified | 758 |
+| Unclassified | 759 |
 
 ## Excluded from analysis
 
@@ -33,6 +33,6 @@ Non-Tech and Unclassified roles remain in collection history but are excluded fr
 | Role category | Count |
 |---|---:|
 | Non-Tech | 541 |
-| Unclassified | 758 |
+| Unclassified | 759 |
 
 This public summary contains aggregate counts only; no job titles, descriptions, URLs, company-level errors, or raw snapshots.
