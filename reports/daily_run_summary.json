@@ -1,106 +1,106 @@
 {
   "active_counts_by_role_category": {
-    "Data/ML/AI": 151,
-    "DevOps/Cloud/SRE/Infra": 83,
+    "Data/ML/AI": 146,
+    "DevOps/Cloud/SRE/Infra": 85,
     "IT Support/Systems": 28,
-    "Non-Tech": 527,
-    "Product/Design (tech-adjacent)": 166,
+    "Non-Tech": 517,
+    "Product/Design (tech-adjacent)": 161,
     "QA/Test": 29,
     "Security": 44,
-    "Software Engineering": 192,
-    "Unclassified": 747
+    "Software Engineering": 194,
+    "Unclassified": 751
   },
-  "active_jobs_after_run": 1967,
+  "active_jobs_after_run": 1955,
   "boards_attempted": 32,
   "boards_fetched": 32,
   "boards_not_fetched": 0,
-  "changed_jobs": 8,
+  "changed_jobs": 7,
   "city_counts": {
     "Bengaluru": {
       "all_jobs": 248,
-      "is_tech_false": 43,
+      "is_tech_false": 40,
       "is_tech_null": 73,
-      "is_tech_true": 132,
-      "non_tech_jobs": 43,
+      "is_tech_true": 135,
+      "non_tech_jobs": 40,
       "product_design_jobs": 14,
-      "tech_jobs": 132,
+      "tech_jobs": 135,
       "unclassified_jobs": 73
     },
     "Delhi NCR": {
-      "all_jobs": 50,
+      "all_jobs": 51,
       "is_tech_false": 11,
-      "is_tech_null": 12,
+      "is_tech_null": 13,
       "is_tech_true": 27,
       "non_tech_jobs": 11,
       "product_design_jobs": 4,
       "tech_jobs": 27,
-      "unclassified_jobs": 12
+      "unclassified_jobs": 13
     },
     "Hyderabad": {
-      "all_jobs": 106,
-      "is_tech_false": 10,
-      "is_tech_null": 36,
-      "is_tech_true": 60,
-      "non_tech_jobs": 10,
+      "all_jobs": 109,
+      "is_tech_false": 9,
+      "is_tech_null": 39,
+      "is_tech_true": 61,
+      "non_tech_jobs": 9,
       "product_design_jobs": 3,
-      "tech_jobs": 60,
-      "unclassified_jobs": 36
+      "tech_jobs": 61,
+      "unclassified_jobs": 39
     },
     "India - Remote/Other": {
-      "all_jobs": 46,
+      "all_jobs": 45,
       "is_tech_false": 16,
-      "is_tech_null": 14,
+      "is_tech_null": 13,
       "is_tech_true": 16,
       "non_tech_jobs": 16,
       "product_design_jobs": 1,
       "tech_jobs": 16,
-      "unclassified_jobs": 14
+      "unclassified_jobs": 13
     },
     "Mumbai": {
-      "all_jobs": 29,
+      "all_jobs": 30,
       "is_tech_false": 13,
-      "is_tech_null": 13,
+      "is_tech_null": 14,
       "is_tech_true": 3,
       "non_tech_jobs": 13,
       "product_design_jobs": 0,
       "tech_jobs": 3,
-      "unclassified_jobs": 13
+      "unclassified_jobs": 14
     },
     "Outside India": {
-      "all_jobs": 1099,
-      "is_tech_false": 345,
-      "is_tech_null": 453,
-      "is_tech_true": 301,
-      "non_tech_jobs": 345,
-      "product_design_jobs": 120,
-      "tech_jobs": 301,
-      "unclassified_jobs": 453
+      "all_jobs": 1085,
+      "is_tech_false": 340,
+      "is_tech_null": 452,
+      "is_tech_true": 293,
+      "non_tech_jobs": 340,
+      "product_design_jobs": 116,
+      "tech_jobs": 293,
+      "unclassified_jobs": 452
     },
     "Pune": {
-      "all_jobs": 62,
+      "all_jobs": 61,
       "is_tech_false": 7,
       "is_tech_null": 15,
-      "is_tech_true": 40,
+      "is_tech_true": 39,
       "non_tech_jobs": 7,
       "product_design_jobs": 4,
-      "tech_jobs": 40,
+      "tech_jobs": 39,
       "unclassified_jobs": 15
     },
     "Unparsed": {
-      "all_jobs": 327,
-      "is_tech_false": 82,
-      "is_tech_null": 131,
-      "is_tech_true": 114,
-      "non_tech_jobs": 82,
-      "product_design_jobs": 20,
-      "tech_jobs": 114,
-      "unclassified_jobs": 131
+      "all_jobs": 326,
+      "is_tech_false": 81,
+      "is_tech_null": 132,
+      "is_tech_true": 113,
+      "non_tech_jobs": 81,
+      "product_design_jobs": 19,
+      "tech_jobs": 113,
+      "unclassified_jobs": 132
     }
   },
   "errors": 0,
-  "five_city_all_jobs": 495,
-  "five_city_tech_jobs": 262,
-  "jobs_seen_this_run": 1967,
+  "five_city_all_jobs": 499,
+  "five_city_tech_jobs": 265,
+  "jobs_seen_this_run": 1955,
   "location_rebucket_moves": {
     "all_jobs": 0,
     "by_city": {
@@ -127,7 +127,7 @@
     },
     "tech_jobs": 0
   },
-  "new_jobs": 34,
-  "run_at": "2026-12-10T08:57:40.985866+00:00",
-  "vanished_jobs": 31
+  "new_jobs": 19,
+  "run_at": "2026-12-11T10:29:45.591414+00:00",
+  "vanished_jobs": 36
 }
