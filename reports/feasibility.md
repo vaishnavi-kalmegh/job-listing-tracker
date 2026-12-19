@@ -77,8 +77,8 @@ If volume is below approximately 300 jobs or any city has no observed entry-leve
 <!-- TECH_FEASIBILITY_START -->
 ## Tech-only feasibility (latest successful collector history)
 
-- Active jobs across the five cities: **481**.
-- Active tech jobs across the five cities: **254**.
+- Active jobs across the five cities: **483**.
+- Active tech jobs across the five cities: **255**.
 - Tech-only volume clears approximately 300 jobs: **NO**.
 - Existing active listings moved from non-city buckets into the five cities by the updated location rules: **0**, including **0 tech jobs**.
 - Counts below are active records in the private collection database; all roles are collected, and filtering is applied only for analysis.
@@ -86,8 +86,8 @@ If volume is below approximately 300 jobs or any city has no observed entry-leve
 | City | All active jobs | Tech-only jobs | Product/Design tag |
 |---|---:|---:|---:|
 | Pune | 59 | 33 | 3 |
-| Hyderabad | 110 | 59 | 3 |
-| Bengaluru | 236 | 133 | 14 |
+| Hyderabad | 111 | 60 | 3 |
+| Bengaluru | 237 | 133 | 14 |
 | Delhi NCR | 47 | 25 | 2 |
 | Mumbai | 29 | 4 | 1 |
 
@@ -98,12 +98,12 @@ The is_tech field is true for technical roles and Product/Design (tech-adjacent)
 | Location bucket | All active jobs | is_tech = true | is_tech = false | is_tech = null | Product/Design |
 |---|---:|---:|---:|---:|---:|
 | Pune | 59 | 33 | 9 | 17 | 3 |
-| Hyderabad | 110 | 59 | 9 | 42 | 3 |
-| Bengaluru | 236 | 133 | 37 | 66 | 14 |
+| Hyderabad | 111 | 60 | 9 | 42 | 3 |
+| Bengaluru | 237 | 133 | 38 | 66 | 14 |
 | Delhi NCR | 47 | 25 | 10 | 12 | 2 |
 | Mumbai | 29 | 4 | 12 | 13 | 1 |
 | India - Remote/Other | 52 | 18 | 19 | 15 | 0 |
-| Outside India | 1088 | 272 | 348 | 468 | 114 |
+| Outside India | 1090 | 275 | 349 | 466 | 114 |
 | Unparsed | 324 | 112 | 74 | 138 | 19 |
 
 ### Excluded from analysis
@@ -114,10 +114,10 @@ These records remain in collection history and are excluded from tech-only analy
 |---|---:|---:|
 | Pune | 9 | 17 |
 | Hyderabad | 9 | 42 |
-| Bengaluru | 37 | 66 |
+| Bengaluru | 38 | 66 |
 | Delhi NCR | 10 | 12 |
 | Mumbai | 12 | 13 |
 | India - Remote/Other | 19 | 15 |
-| Outside India | 348 | 468 |
+| Outside India | 349 | 466 |
 | Unparsed | 74 | 138 |
 <!-- TECH_FEASIBILITY_END -->
