@@ -14,7 +14,7 @@
   "boards_attempted": 32,
   "boards_fetched": 32,
   "boards_not_fetched": 0,
-  "changed_jobs": 1,
+  "changed_jobs": 0,
   "city_counts": {
     "Bengaluru": {
       "all_jobs": 237,
@@ -127,7 +127,7 @@
     },
     "tech_jobs": 0
   },
-  "new_jobs": 5,
-  "run_at": "2026-12-19T23:15:52.428558+00:00",
-  "vanished_jobs": 2
+  "new_jobs": 1,
+  "run_at": "2026-12-20T23:45:16.293584+00:00",
+  "vanished_jobs": 1
 }

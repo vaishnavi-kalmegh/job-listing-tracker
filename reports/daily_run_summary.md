@@ -1,12 +1,12 @@
 # Daily collection summary
 
-- Run time (UTC): 2026-12-19T23:15:52.428558+00:00
+- Run time (UTC): 2026-12-20T23:45:16.293584+00:00
 - Boards attempted: 32
 - Boards fetched completely: 32
 - Errors/incomplete boards: 0
-- New jobs: 5
-- Changed jobs: 1
-- Vanished jobs (confirmed only by complete snapshots): 2
+- New jobs: 1
+- Changed jobs: 0
+- Vanished jobs (confirmed only by complete snapshots): 1
 - Active jobs in private history after run: 1949
 - Active tech jobs in the five cities: 255
 - Existing active listings rebucketed into the five cities: 0
