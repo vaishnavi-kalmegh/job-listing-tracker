@@ -3,14 +3,14 @@
     "Data/ML/AI": 143,
     "DevOps/Cloud/SRE/Infra": 82,
     "IT Support/Systems": 19,
-    "Non-Tech": 508,
+    "Non-Tech": 507,
     "Product/Design (tech-adjacent)": 162,
     "QA/Test": 24,
     "Security": 44,
     "Software Engineering": 183,
-    "Unclassified": 740
+    "Unclassified": 737
   },
-  "active_jobs_after_run": 1905,
+  "active_jobs_after_run": 1901,
   "boards_attempted": 32,
   "boards_fetched": 32,
   "boards_not_fetched": 0,
@@ -67,11 +67,11 @@
       "unclassified_jobs": 12
     },
     "Outside India": {
-      "all_jobs": 1069,
-      "is_tech_false": 341,
+      "all_jobs": 1068,
+      "is_tech_false": 340,
       "is_tech_null": 452,
       "is_tech_true": 276,
-      "non_tech_jobs": 341,
+      "non_tech_jobs": 340,
       "product_design_jobs": 118,
       "tech_jobs": 276,
       "unclassified_jobs": 452
@@ -87,20 +87,20 @@
       "unclassified_jobs": 16
     },
     "Unparsed": {
-      "all_jobs": 322,
+      "all_jobs": 319,
       "is_tech_false": 74,
-      "is_tech_null": 137,
+      "is_tech_null": 134,
       "is_tech_true": 111,
       "non_tech_jobs": 74,
       "product_design_jobs": 21,
       "tech_jobs": 111,
-      "unclassified_jobs": 137
+      "unclassified_jobs": 134
     }
   },
   "errors": 0,
   "five_city_all_jobs": 463,
   "five_city_tech_jobs": 251,
-  "jobs_seen_this_run": 1905,
+  "jobs_seen_this_run": 1901,
   "location_rebucket_moves": {
     "all_jobs": 0,
     "by_city": {
@@ -127,7 +127,7 @@
     },
     "tech_jobs": 0
   },
-  "new_jobs": 17,
-  "run_at": "2026-12-25T00:30:08.000311+00:00",
-  "vanished_jobs": 54
+  "new_jobs": 0,
+  "run_at": "2026-12-26T00:22:42.514758+00:00",
+  "vanished_jobs": 4
 }

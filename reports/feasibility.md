@@ -103,8 +103,8 @@ The is_tech field is true for technical roles and Product/Design (tech-adjacent)
 | Delhi NCR | 41 | 24 | 7 | 10 | 2 |
 | Mumbai | 29 | 6 | 11 | 12 | 2 |
 | India - Remote/Other | 51 | 19 | 17 | 15 | 1 |
-| Outside India | 1069 | 276 | 341 | 452 | 118 |
-| Unparsed | 322 | 111 | 74 | 137 | 21 |
+| Outside India | 1068 | 276 | 340 | 452 | 118 |
+| Unparsed | 319 | 111 | 74 | 134 | 21 |
 
 ### Excluded from analysis
 
@@ -118,6 +118,6 @@ These records remain in collection history and are excluded from tech-only analy
 | Delhi NCR | 7 | 10 |
 | Mumbai | 11 | 12 |
 | India - Remote/Other | 17 | 15 |
-| Outside India | 341 | 452 |
-| Unparsed | 74 | 137 |
+| Outside India | 340 | 452 |
+| Unparsed | 74 | 134 |
 <!-- TECH_FEASIBILITY_END -->
