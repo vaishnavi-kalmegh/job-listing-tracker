@@ -1,14 +1,14 @@
 # Daily collection summary
 
-- Run time (UTC): 2026-12-26T00:22:42.514758+00:00
+- Run time (UTC): 2026-12-26T23:52:29.627592+00:00
 - Boards attempted: 32
 - Boards fetched completely: 32
 - Errors/incomplete boards: 0
-- New jobs: 0
+- New jobs: 9
 - Changed jobs: 0
-- Vanished jobs (confirmed only by complete snapshots): 4
-- Active jobs in private history after run: 1901
-- Active tech jobs in the five cities: 251
+- Vanished jobs (confirmed only by complete snapshots): 10
+- Active jobs in private history after run: 1900
+- Active tech jobs in the five cities: 250
 - Existing active listings rebucketed into the five cities: 0
 - Tech jobs among those rebucketed listings: 0
 
@@ -17,14 +17,14 @@
 | Role category | Count |
 |---|---:|
 | Software Engineering | 183 |
-| Data/ML/AI | 143 |
-| DevOps/Cloud/SRE/Infra | 82 |
+| Data/ML/AI | 142 |
+| DevOps/Cloud/SRE/Infra | 83 |
 | QA/Test | 24 |
 | Security | 44 |
 | IT Support/Systems | 19 |
-| Product/Design (tech-adjacent) | 162 |
-| Non-Tech | 507 |
-| Unclassified | 737 |
+| Product/Design (tech-adjacent) | 161 |
+| Non-Tech | 506 |
+| Unclassified | 738 |
 
 ## Excluded from analysis
 
@@ -32,7 +32,7 @@ Non-Tech and Unclassified roles remain in collection history but are excluded fr
 
 | Role category | Count |
 |---|---:|
-| Non-Tech | 507 |
-| Unclassified | 737 |
+| Non-Tech | 506 |
+| Unclassified | 738 |
 
 This public summary contains aggregate counts only; no job titles, descriptions, URLs, company-level errors, or raw snapshots.
